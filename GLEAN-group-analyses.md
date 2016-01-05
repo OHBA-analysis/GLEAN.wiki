@@ -1,3 +1,5 @@
+GLEAN offers a number of functions for group analyses. Each function takes as an input an existing GLEAN structure and a list of settings, and outputs an updated GLEAN structure with the results saved as a new field in GLEAN.results. The group design is specified in the settings, using a group design matrix and list of contrasts. For more details type "help glean".
+
 #### Group differences in power (not state specific)
 
 _glean_group_power.m_
