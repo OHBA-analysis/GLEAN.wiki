@@ -1,5 +1,5 @@
 ### Download
-The dataset and example scripts can be downloaded [here](https://www.dropbox.com/s/gcci69z9r4toerd/GLEAN_demo.zip?dl=0)).
+The dataset and example scripts can be downloaded [here](https://www.dropbox.com/s/gcci69z9r4toerd/GLEAN_demo.zip?dl=0).
 
 ### Data
 The data consist of 2 sessions of 10 minutes of eyes open resting state data recorded from 6 subjects on an Elekta Neuromag system (using the 204 planar gradiometers only). The data were band-pass filtered between 4 and 30 Hz and projected onto a regular 8 mm grid in source space using an LCMV beamformer. The data are saved as SPM12 MEEG objects in sensor space, and the beamformer weights are saved as a virtual montage.
@@ -8,8 +8,8 @@ The data consist of 2 sessions of 10 minutes of eyes open resting state data rec
 The analysis script for running the hidden Markov model with GLEAN is included in the above download. The example script is "glean_demo_script.m". Below is a more detailed explanation of this script.
 
 
-#### Setup input data (can be downloaded [here](https://www.dropbox.com/s/gcci69z9r4toerd/GLEAN_demo.zip?dl=0))
-List of data files. 
+#### Setup input data
+Specify a list of data files to include in the analysis. This corresponds to the example dataset in /data/.
 
 ```matlab
 data = {'./data/s01_rest1.mat'
