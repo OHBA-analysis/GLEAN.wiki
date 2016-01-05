@@ -33,9 +33,10 @@ To run a GLEAN analysis type:
 run_glean(GLEAN)
 ```
 
-#### Example dataset: 
-An example dataset may be downloaded from [here](https://www.dropbox.com/s/gcci69z9r4toerd/GLEAN_demo.zip?dl=0)
-This also contains an example analysis script. More info [[here|Example-GLEAN-analysis]]
+#### Example dataset and analysis: 
+An example dataset and analysis scripts may be downloaded from [here](https://www.dropbox.com/s/gcci69z9r4toerd/GLEAN_demo.zip?dl=0)
+
+More info [[here|Example-GLEAN-analysis]]
 
 #### If using this toolbox please consider citing the following:
 
