@@ -32,9 +32,7 @@ run_glean(GLEAN)
 ```
 
 #### Example dataset and analysis: 
-An example dataset and analysis scripts may be downloaded from [here](https://www.dropbox.com/s/gcci69z9r4toerd/GLEAN_demo.zip?dl=0)
-
-More info [[here|Example-GLEAN-analysis]]
+An example dataset and analysis scripts for running GLEAN is provided [[here|Example-GLEAN-analysis]]
 
 #### If using this toolbox please consider citing the following:
 
