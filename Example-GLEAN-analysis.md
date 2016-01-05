@@ -1,10 +1,7 @@
-
-
 ### Setup input data (can be downloaded [here](https://www.dropbox.com/s/gcci69z9r4toerd/GLEAN_demo.zip?dl=0))
 List of data files. These data consist of 2 sessions of 10 minutes of eyes open resting state data recorded from 6 subjects on an Elekta Neuromag system (using the 204 planar gradiometers only). The data were band-pass filtered between 4 and 30 Hz and projected onto a regular 8 mm grid in source space using an LCMV beamformer. The data are saved as SPM12 MEEG objects in sensor space, and the beamformer weights are saved as a virtual montage.
 
 ```matlab
-% Directory of the data:
 data = {'./data/s01_rest1.mat'
         './data/s01_rest2.mat'
         './data/s02_rest1.mat'
@@ -60,12 +57,11 @@ settings.model.hmm.nreps   = 1;
 Setting up the GLEAN analysis is achieved by calling "glean_setup". This takes the GLEAN name, the data and the settings and parses these inputs to create the GLEAN structure with its associated metadata and data/directory structure.
 
 ```matlab
-% Set up the GLEAN settings, data paths etc:
 GLEAN = glean_setup(glean_name,data,settings);
 ```
 
 This returns a GLEAN structure containing all information necessary to run the analysis:
-```matlab
+```
 GLEAN = 
 
         name: './glean_demo.mat'
@@ -76,8 +72,11 @@ GLEAN =
      results: [1x1 struct] 
 ```
 
-### Running 
-% Run the analysis:
+### Running the GLEAN analysis
+Finally, the GLEAN analysis may be run:
+
+```matlab
 glean_run(GLEAN)
+```
 
 
