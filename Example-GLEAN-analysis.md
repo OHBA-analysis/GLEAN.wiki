@@ -1,5 +1,15 @@
-### Setup input data (can be downloaded [here](https://www.dropbox.com/s/gcci69z9r4toerd/GLEAN_demo.zip?dl=0))
-List of data files. These data consist of 2 sessions of 10 minutes of eyes open resting state data recorded from 6 subjects on an Elekta Neuromag system (using the 204 planar gradiometers only). The data were band-pass filtered between 4 and 30 Hz and projected onto a regular 8 mm grid in source space using an LCMV beamformer. The data are saved as SPM12 MEEG objects in sensor space, and the beamformer weights are saved as a virtual montage.
+### Download
+The dataset and example scripts can be downloaded [here](https://www.dropbox.com/s/gcci69z9r4toerd/GLEAN_demo.zip?dl=0)).
+
+### Data
+The data consist of 2 sessions of 10 minutes of eyes open resting state data recorded from 6 subjects on an Elekta Neuromag system (using the 204 planar gradiometers only). The data were band-pass filtered between 4 and 30 Hz and projected onto a regular 8 mm grid in source space using an LCMV beamformer. The data are saved as SPM12 MEEG objects in sensor space, and the beamformer weights are saved as a virtual montage.
+
+### Analysis scripts
+The analysis script for running the hidden Markov model with GLEAN is included in the above download. The example script is "glean_demo_script.m". Below is a more detailed explanation of this script.
+
+
+#### Setup input data (can be downloaded [here](https://www.dropbox.com/s/gcci69z9r4toerd/GLEAN_demo.zip?dl=0))
+List of data files. 
 
 ```matlab
 data = {'./data/s01_rest1.mat'
@@ -16,14 +26,14 @@ data = {'./data/s01_rest1.mat'
         './data/s06_rest2.mat'};
 ```
 
-### Set up the directory in which to save the GLEAN analysis, and give this analysis a name.
+#### Set up the directory in which to save the GLEAN analysis, and give this analysis a name.
 The metadata and results will be saved in a .mat file by this name. Any data created by GLEAN will be saved in subfolders within the same directory as filename. Note that it is possible to create multiple GLEANs with different names within the same directory. GLEAN analyses may be run with different settings may be contained in the same directory but the data must NOT change.
 
-#### Directory structure
+##### Note on directory structure
 Directories for each stage are specified using the .dir setting. If a full path is provided the files associated with this stage will be stored here. If a single directory name is provided it will place a subdirectory under the parent directory. If left blank it will assign a directory name based on the specified settings. The latter two options are preferred, as this makes it easier to run GLEAN with difference settings for the model or subspace, without having to recompute the envelopes every time, and also keep track of the data.
 
 
-### Settings
+#### Settings
 Below are settings for running a GLEAN analysis using the hidden Markov model. Settings are specified for each of the 3 main stages: envelope, subspace and model. Type "help glean_check" for more details on these settings.
 
 ```matlab
@@ -53,7 +63,7 @@ settings.model.hmm.nreps   = 1;
 ```
 
 
-### Setting up the GLEAN analysis
+#### Setting up the GLEAN analysis
 Setting up the GLEAN analysis is achieved by calling "glean_setup". This takes the GLEAN name, the data and the settings and parses these inputs to create the GLEAN structure with its associated metadata and data/directory structure.
 
 ```matlab
@@ -72,7 +82,7 @@ GLEAN =
      results: [1x1 struct] 
 ```
 
-### Running the GLEAN analysis
+#### Running the GLEAN analysis
 Finally, the GLEAN analysis may be run:
 
 ```matlab
