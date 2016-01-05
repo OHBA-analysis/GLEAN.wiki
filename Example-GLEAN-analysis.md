@@ -89,4 +89,8 @@ Finally, the GLEAN analysis may be run:
 glean_run(GLEAN)
 ```
 
+#### Producing results and outputs
+Once the model has been inferred, GLEAN offers a number of options for generating post-hoc results (e.g. spatial and temporal properties of HMM states). See [[this page|Example-GLEAN-results]]
+
+
 
