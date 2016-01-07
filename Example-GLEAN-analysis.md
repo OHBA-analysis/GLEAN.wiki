@@ -1,5 +1,5 @@
 ### Download
-The dataset and example scripts can be downloaded [here](www.fmrib.ox.ac.uk/~woolrich/GLEAN_demo.zip).
+[Download the dataset and example scripts](http://www.fmrib.ox.ac.uk/~woolrich/GLEAN_demo.zip).
 
 ### Data
 The data consist of 2 sessions of 10 minutes of eyes open resting state data recorded from 6 subjects on an Elekta Neuromag system (using the 204 planar gradiometers only). The data were band-pass filtered between 4 and 30 Hz and projected onto a regular 8 mm grid in source space using an LCMV beamformer. The data are saved as SPM12 MEEG objects in sensor space, and the beamformer weights are saved as a virtual montage.
