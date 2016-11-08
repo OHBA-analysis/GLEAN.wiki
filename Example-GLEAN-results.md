@@ -18,7 +18,8 @@ GLEAN = glean.temporal_stats(GLEAN,settings)
 ```
 
 GLEAN now contains a new field "temporal_stats" within GLEAN.results:
-```
+
+```matlab
 >> GLEAN.results.temporal_stats
 
 ans = 
@@ -35,7 +36,7 @@ ans =
 
 This results field contains the settings, as well as the stats and plots for each of the temporal statistic, e.g. "Fractional Occupancy":
 
-```
+```matlab
 >> GLEAN.results.temporal_stats.FractionalOccupancy
 
 ans = 
@@ -57,13 +58,13 @@ The function "glean.pcorr" will create spatial maps for each state, by computing
 ```matlab
 settings            = [];
 settings.format     = 'nii';
-settings.space      = {'voxel','parcel'};
+settings.space      = {'parcel'};
 GLEAN = glean.pcorr(GLEAN,settings);
 ```
 
 GLEAN now contains a new field "temporal_stats" within GLEAN.results:
 
-```
+```matlab
 >> GLEAN.results.pcorr
 
 ans = 
@@ -76,7 +77,7 @@ ans =
 
 This results field contains the settings, as well as spatial maps in each subspace (voxel/parcel) for each session and the group average:
 
-```
+```matlab
 >> GLEAN.results.pcorr.voxel
 
 ans = 
@@ -85,6 +86,11 @@ ans =
       groupmaps: {'.../results/pcorr/voxel/group_pcorr_0-InfHz.nii'}
 ```
 
-These .nii maps may be opened for viewing, for example in fslview.
+These .nii maps may be opened for viewing, for example in fslview e.g.
 
+```matlab
+fslview(GLEAN.results.pcorr.parcel.sessionmaps{1},[])
+```
+
+(using the `fslview` wrapper function in OSL)
 
