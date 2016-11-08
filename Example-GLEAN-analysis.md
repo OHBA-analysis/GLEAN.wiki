@@ -64,10 +64,10 @@ settings.model.hmm.nreps   = 1;
 
 
 #### Setting up the GLEAN analysis
-Setting up the GLEAN analysis is achieved by calling "glean_setup". This takes the GLEAN name, the data and the settings and parses these inputs to create the GLEAN structure with its associated metadata and data/directory structure.
+Setting up the GLEAN analysis is achieved by calling "glean.setup". This takes the GLEAN name, the data and the settings and parses these inputs to create the GLEAN structure with its associated metadata and data/directory structure.
 
 ```matlab
-GLEAN = glean_setup(glean_name,data,settings);
+GLEAN = glean.setup(glean_name,data,settings);
 ```
 
 This returns a GLEAN structure containing all information necessary to run the analysis:
@@ -86,10 +86,11 @@ GLEAN =
 Finally, the GLEAN analysis may be run:
 
 ```matlab
-glean_run(GLEAN)
+glean.run(GLEAN)
 ```
 
 #### Producing results and outputs
+
 Once the model has been inferred, GLEAN offers a number of options for generating post-hoc results (e.g. spatial and temporal properties of HMM states). See [[this page|Example-GLEAN-results]] for examples of how to generate these results.
 
 

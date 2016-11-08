@@ -6,32 +6,48 @@ GLEAN (Group Level Exploratory Analysis of Networks) is a MATLAB pipeline for id
 
 After the decomposition has been run, post-hoc analyses and results may be computed at the session and group-level.
 
-### Requirements:
+### Requirements
+
 - MATLAB: http://www.mathworks.com/products/matlab/
 - SPM12: http://www.fil.ion.ucl.ac.uk/spm/software/spm12/
 - FSL:  http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/
+- HMM-MAR: https://github.com/OHBA-analysis/HMM-MAR/
+- ROI-nets: https://github.com/OHBA-analysis/MEG-ROI-nets
+
+### Installation
+
+1. Set up all dependencies
+2. Add `GLEAN` repository folder to the MATLAB path
+3. Run `startup_glean` to initialize GLEAN
+
+### Basic usage
 
 To view the contents of this toolbox type:
+
 ```matlab
 help glean
 ```
 For details on how to set up a new GLEAN analysis type:
+
 ```matlab
-help glean_setup
+help glean.setup
 ```
 For details on particular GLEAN settings type:
+
 ```matlab
-help glean_check
+help glean.check
 ```
 To run a GLEAN analysis type:
+
 ```matlab
-run_glean(GLEAN)
+glean.run(GLEAN)
 ```
 
-#### Example dataset and analysis: 
+#### Example dataset and analysis
+
 An example dataset and analysis scripts for running GLEAN is provided [[here|Example-GLEAN-analysis]]
 
-#### If using this toolbox please consider citing the following:
+#### If using this toolbox please consider citing the following
 
 1. "Fast transient networks in spontaneous human brain activity", Baker el al., eLife, 2014
 2. "Spectrally resolved fast transient brain states in electrophysiological data", Vidaurre et al., NeuroImage, 2016

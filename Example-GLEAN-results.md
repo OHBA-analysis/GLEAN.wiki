@@ -6,15 +6,15 @@ The main three stages of GLEAN run the envelope, subspace and model inference st
 The inferred HMM state time courses may be displayed as follows:
 
 ```matlab
-glean_plot_timecourse(GLEAN)
+glean.plot_timecourse(GLEAN)
 ```
 
 #### Computing temporal properties the state time courses
-The function "glean_temporal_stats" will generate summary statistic of these state time courses, and append these results to the GLEAN structure:
+The function "glean.temporal_stats" will generate summary statistic of these state time courses, and append these results to the GLEAN structure:
 
 ```matlab
 settings = struct('plot',1)
-GLEAN = glean_temporal_stats(GLEAN,settings)
+GLEAN = glean.temporal_stats(GLEAN,settings)
 ```
 
 GLEAN now contains a new field "temporal_stats" within GLEAN.results:
@@ -52,13 +52,13 @@ open(GLEAN.results.temporal_stats.FractionalOccupancy.plots.stats)
 ```
 
 #### Creating spatial maps for each state
-The function "glean_pcorr" will create spatial maps for each state, by computing the partial correlation between each session's state time courses and the envelope data at each voxel. These maps may be output as .nii files (or alternatively as .mat files), and may be computed using the voxelwise or parcelwise data:
+The function "glean.pcorr" will create spatial maps for each state, by computing the partial correlation between each session's state time courses and the envelope data at each voxel. These maps may be output as .nii files (or alternatively as .mat files), and may be computed using the voxelwise or parcelwise data:
 
 ```matlab
 settings            = [];
 settings.format     = 'nii';
 settings.space      = {'voxel','parcel'};
-GLEAN = glean_pcorr(GLEAN,settings);
+GLEAN = glean.pcorr(GLEAN,settings);
 ```
 
 GLEAN now contains a new field "temporal_stats" within GLEAN.results:
