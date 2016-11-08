@@ -5,21 +5,21 @@ The main three stages of GLEAN run the envelope, subspace and model inference st
 
 The inferred HMM state time courses may be displayed as follows:
 
-```matlab
+```
 glean.plot_timecourse(GLEAN)
 ```
 
 #### Computing temporal properties the state time courses
 The function "glean.temporal_stats" will generate summary statistic of these state time courses, and append these results to the GLEAN structure:
 
-```matlab
+```
 settings = struct('plot',1)
 GLEAN = glean.temporal_stats(GLEAN,settings)
 ```
 
 GLEAN now contains a new field "temporal_stats" within GLEAN.results:
 
-```matlab
+```
 >> GLEAN.results.temporal_stats
 
 ans = 
@@ -36,7 +36,7 @@ ans =
 
 This results field contains the settings, as well as the stats and plots for each of the temporal statistic, e.g. "Fractional Occupancy":
 
-```matlab
+```
 >> GLEAN.results.temporal_stats.FractionalOccupancy
 
 ans = 
@@ -55,7 +55,7 @@ open(GLEAN.results.temporal_stats.FractionalOccupancy.plots.stats)
 #### Creating spatial maps for each state
 The function "glean.pcorr" will create spatial maps for each state, by computing the partial correlation between each session's state time courses and the envelope data at each voxel. These maps may be output as .nii files (or alternatively as .mat files), and may be computed using the voxelwise or parcelwise data:
 
-```matlab
+```
 settings            = [];
 settings.format     = 'nii';
 settings.space      = {'parcel'};
@@ -64,7 +64,7 @@ GLEAN = glean.pcorr(GLEAN,settings);
 
 GLEAN now contains a new field "temporal_stats" within GLEAN.results:
 
-```matlab
+```
 >> GLEAN.results.pcorr
 
 ans = 
@@ -77,7 +77,7 @@ ans =
 
 This results field contains the settings, as well as spatial maps in each subspace (voxel/parcel) for each session and the group average:
 
-```matlab
+```
 >> GLEAN.results.pcorr.voxel
 
 ans = 
@@ -88,7 +88,7 @@ ans =
 
 These .nii maps may be opened for viewing, for example in fslview e.g.
 
-```matlab
+```
 fslview(GLEAN.results.pcorr.parcel.sessionmaps{1},[])
 ```
 
