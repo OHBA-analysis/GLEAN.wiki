@@ -38,7 +38,7 @@ Below are settings for running a GLEAN analysis using the hidden Markov model. S
 
 ```matlab
 % Name for this GLEAN analysis:
-glean_name = './glean_demo.mat');
+glean_name = './glean_demo.mat';
     
 % Clear settings
 settings = struct;
