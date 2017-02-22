@@ -27,14 +27,14 @@ data = {'./data/s01_rest1.mat'
 ```
 
 #### Set up the directory in which to save the GLEAN analysis, and give this analysis a name.
-The metadata and results will be saved in a .mat file by this name. Any data created by GLEAN will be saved in subfolders within the same directory as filename. Note that it is possible to create multiple GLEANs with different names within the same directory. GLEAN analyses may be run with different settings may be contained in the same directory but the data must NOT change.
+The metadata and results will be saved in a .mat file by this name. Any data created by GLEAN will be saved in subfolders within the same directory as filename. Note that it is possible to create multiple GLEANs with different names within the same directory. GLEAN analyses may be run with different settings which may be contained in the same directory, but the data must NOT change.
 
 ##### Note on directory structure
 Directories for each stage are specified using the .dir setting. If a full path is provided the files associated with this stage will be stored here. If a single directory name is provided it will place a subdirectory under the parent directory. If left blank it will assign a directory name based on the specified settings. The latter two options are preferred, as this makes it easier to run GLEAN with difference settings for the model or subspace, without having to recompute the envelopes every time, and also keep track of the data.
 
 
 #### Settings
-Below are settings for running a GLEAN analysis using the hidden Markov model. Settings are specified for each of the 3 main stages: envelope, subspace and model. Type "help glean_check" for more details on these settings.
+Below are settings for running a GLEAN analysis using the hidden Markov model. Settings are specified for each of the 3 main stages: envelope, subspace and model. Type "help glean.check" for more details on these settings.
 
 ```matlab
 % Name for this GLEAN analysis:
